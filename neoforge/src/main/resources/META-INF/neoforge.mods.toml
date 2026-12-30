@@ -13,7 +13,7 @@ iconFile = "assets/${mod_id}/logo.png"
 displayURL = "${mod_github}"
 
 [[mixins]]
-config = "${mod_id}.common.mixins.json"
+config = "${mod_id}.neoforge.mixins.json"
 
 [[dependencies.${ mod_id }]]
 modId = "neoforge"

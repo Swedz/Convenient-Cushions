@@ -19,7 +19,7 @@
         "client": []
     },
     "mixins": [
-        "${mod_id}.common.mixins.json"
+        "${mod_id}.fabric.mixins.json"
     ],
     "depends": {
         "fabricloader": "*",
